@@ -168,6 +168,16 @@ a {
   color: var(--accent, #9c7a3c);
 }
 
+.about-copy p a {
+  text-decoration-line: underline;
+  text-decoration-color: rgba(201, 168, 106, 0.7);
+  text-underline-offset: 4px;
+}
+
+.about-copy p a:hover {
+  color: var(--accent, #9c7a3c);
+}
+
 .footer-links {
   display: flex;
   gap: 18px;
