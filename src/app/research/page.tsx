@@ -155,13 +155,13 @@ export default function ResearchPage() {
         <SectionTitle
           eyebrow="Papers in Progress"
           title={"文化を、\n論文にして残す"}
-          description="TRPGという遊びの歩みを、学術のことばで記録する――投稿中・執筆中の研究です。"
+          description="TRPGという遊びの歩みを、学術のことばで記録する――公開した研究と、執筆中の研究です。"
         />
         <div className="about-copy">
           <p>
             制作と並行して、TRPG文化を対象にした学術論文の執筆を進めています。
-            教員の助言を受けて改稿を重ねた論文1本を査読つき学術誌へ投稿し、現在査読中です。
-            内容は、査読を終えたらあらためてご紹介します。
+            査読つき学術誌に投稿した論文（不採択）を、査読での指摘をもとに書き直し、
+            <a href="https://note.com/061112160922/n/n8e1d6153d227" target="_blank" rel="noreferrer">Noteで無料公開</a>しています。
           </p>
           <p>
             このほか、ミニチュアウォーゲームからTRPGが生まれる過程の設計転換を扱う論文も執筆中です。
