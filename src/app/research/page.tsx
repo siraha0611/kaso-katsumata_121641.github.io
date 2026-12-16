@@ -9,6 +9,11 @@ export const metadata = {
 
 const notes = [
   {
+    title: "日本のTRPGは、どう遊ばれてきたか。1984年から2026年までの日本においての歴史",
+    tag: "TRPGの歴史・無料公開",
+    href: "https://note.com/061112160922/n/n8e1d6153d227"
+  },
+  {
     title: "はじめての卓で、PLとKPが気をつけること【初心者編】",
     tag: "初心者向け連載",
     href: "https://note.com/061112160922/n/n3fcc164dbf09"
